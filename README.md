@@ -5,7 +5,7 @@
 
 
 ## How to train
-Step 1: download dataset and extract to working directory: https://www.kaggle.com/datasets/crawford/cat-dataset
+Step 1: download dataset and extract to working directory: https://www.kaggle.com/datasets/crawford/cat-dataset, https://www.kaggle.com/datasets/vishwajeetpatel/cat-images
 NOTE that the working dir must NOT contain any images or subfolders that contain images
 
 Step 2: ```pip install torch torchvision functorch adabelief-pytorch```
